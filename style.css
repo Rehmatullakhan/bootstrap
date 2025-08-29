@@ -1,0 +1,135 @@
+*{
+    
+  font-family: "Inter", sans-serif;
+}
+.container{
+  
+}
+.row{
+   
+}
+.zindex {
+    z-index: 100;
+}
+@media (min-width: 1400px) {
+    .container-xxl, .container-xl, .container-lg, .container-md, .container-sm, .container {
+        max-width: 1170px;
+    }
+}
+
+img{
+    width: 60px;
+    height: 60px;
+}
+.bg{
+    background: linear-gradient(to right, #0ACEFE,#2699FB);
+}
+@media only screen and (min-width:200px) and (max-width:575px){
+   
+    .outer{
+        position: fixed;
+        bottom: 0px;
+        padding: 5px 0;
+        background: white;
+        justify-content: center;
+        left: 0px;
+    }
+    .bannerContent h1{
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    text-align: center;
+}
+.bannerContent br{
+    display: none;
+}
+.bannerContent p, .bannerContent ul li{
+    font-size: 16px !important;
+}
+.bannerContentBtn button{
+    width: 100% !important;
+}
+.bannerContentBtn{
+    flex-direction: column;
+}
+.bannerForm {
+    padding: 40px;
+} 
+.highLightSection h2{
+    font-size: 28px;
+  
+}
+
+}
+.bannerContent h1{
+    font-size: 52px;
+    font-weight: 700;
+}
+.bannerContent h1 span{
+    color: #2699fb;
+    text-decoration: underline;
+}
+.bannerContent p{
+    font-size: 22px;
+}
+.bannerContent ul{
+    list-style: none;
+}
+.bannerContent ul li{
+    font-size: 22px;
+}
+.bannerContent ul li i{
+    color:#2699fb ;
+}
+.bannerContentBtn button{
+    width: 50%;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+.bannerContentBtn button:first-child{
+    background: linear-gradient(to right, #0ACEFE, #2699FB);
+    color: white;
+}
+.bannerForm {
+    padding: 40px;
+    border-radius: 10px;
+    
+} 
+.bannerForm h3{
+    font-size: 18px;
+    font-weight: 700;
+}
+.bannerForm button{
+    width: 100%;
+    padding: 10px 0;
+    background: linear-gradient(to right, #0ACEFE, #2699FB);
+    color: white;
+    border: none;
+
+}
+.counterSection h2{
+    font-size: 30px;
+    font-weight: 700;
+    color: #2699fb;
+}
+.highLightSection{
+  background-color: #F7FAFF;  
+}
+.highLightSection h2{
+    font-size: 36px;
+    font-weight: 700;
+    color: #0A2134;
+}
+.highlightItems h4{
+font-size: 20px;
+}
+.highlightItems p{
+    font-size: 15px;
+}
+#navbarNav ul li a{
+    font-weight: bold;
+    margin-right: 15px;
+    color: #2699fb;
+ 
+}
+ 
+     

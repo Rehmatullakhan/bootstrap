@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modal -->
+<div class="modal fade" id="enModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Enquire Model</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+           <form action="" class="bannerForm p-3">
+                    <h3>Book your Free Class Now!</h3>
+                    <p>2 days of free demo classes without paying in advance</p>
+                     <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" class="form-control">
+  </div>
+   <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" class="form-control">
+  </div>
+  <div class="mb-3">
+     <label class="form-label">Mobile Number</label>
+  <div class="input-group">
+  <span class="input-group-text" id="basic-addon1">+92</span>
+  <input type="text" class="form-control" placeholder="Enter your mobile number" ></div>
+</div>
+<div class="mb-3">
+    <button>Register Now</button>
+</div>
+                </form>
+      </div>
+     
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="bookModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Enquire Model</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+           <form action="" class="bannerForm p-3">
+                    <h3>Book your Free Class Now!</h3>
+                    <p>2 days of free demo classes without paying in advance</p>
+                     <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" class="form-control">
+  </div>
+  <div class="mb-3">
+     <label class="form-label">Mobile Number</label>
+  <div class="input-group">
+  <span class="input-group-text" id="basic-addon1">+92</span>
+  <input type="text" class="form-control" placeholder="Enter your mobile number" ></div>
+</div>
+<div class="mb-3">
+    <button>Register Now</button>
+</div>
+                </form>
+      </div>
+     
+    </div>
+  </div>
+</div>
+    <!-- <div class="container text-sm-start text-md-end text-lg-center" style="background-color: brown;">hello</div>
+    <div class="container" style="background-color: blue;">t</div>
+     <div class="container-fluid" style="background-color: black;">t</div> -->
+    
+        <!-- <div class="row">
+            <div class="col-lg-3 col-sm-6 col-12" style="background-color: aqua;">d</div>
+             <div class="col-lg-3 col-sm-6 col-12" style="background-color: blue;">d</div>
+              <div class="col-lg-3 col-sm-6 col-12" style="background-color: blueviolet;">d</div>
+               <div class="col-lg-3 col-sm-6 col-12" style="background-color: brown;">d</div>
+        </div> -->
+<!-- 
+          <div class="row">
+            <div class="col" style="background-color: aqua;">d</div>
+             <div class="col" style="background-color: blue;">d</div>
+              <div class="col" style="background-color: blueviolet;">d</div>
+               <div class="col" style="background-color: brown;">d</div>
+                <div class="col" style="background-color: rgb(23, 18, 29);">d</div>
+        </div>
+         <div class="row">
+            <div class="col-lg-8" style="background-color: aqua;">d</div>
+             <div class="col-lg-2" style="background-color: blue;">d</div>
+              <div class="col-lg-1" style="background-color: blueviolet;">d</div>
+               <div class="col-lg-1" style="background-color: brown;">d</div>
+              
+        </div>
+   -->
+<!-- py-4 for padding y axis and px-4 padding x axis -->
+  <!-- <div class="container">
+     <div class="row row-cols-lg-5 row-cols-sm-2 row-cols-1 gx-4 gy-4">
+            <div class="col">
+                <div style="background-color: aqua;">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div>
+            </div>
+             <div class="col"> <div  style="background-color: rgb(71, 50, 33);">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+              <div class="col"> <div style="background-color: rgb(48, 51, 51);">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+               <div class="col"> <div style="background-color: rgb(32, 16, 124);">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+                 <div class="col">
+                <div style="background-color: aqua;">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div>
+            </div>
+             <div class="col"> <div style="background-color: rgb(71, 50, 33);">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+              <div class="col"> <div style="background-color: rgb(48, 51, 51);">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+               <div class="col"> <div style="background-color: rgb(32, 16, 124);">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+                  <div class="col"> <div style="background-color: rgb(48, 51, 51);">
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+               <div class="col"> <div style="background-color: rgb(32, 16, 124);">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat sint animi asperiores, 
+               quos autem nobis doloremque reprehenderit inventore magni excepturi saepe nesciunt praesentium.
+                Nulla eveniet tempora sed beatae iusto impedit.
+                </div></div>
+        </div>
+        </div> -->
+
+<!-- 
+         <div class="row row-cols-lg-6 row-cols-sm-2 row-cols-1">
+            <div  style="background-color: aqua;">d</div>
+             <div  style="background-color: blue;">d</div>
+              <div  style="background-color: blueviolet;">d</div>
+               <div  style="background-color: brown;">d</div>
+                <div  style="background-color: rgb(23, 18, 29);">d</div>
+                 <div  style="background-color: brown;">d</div>
+        </div> -->
+
+<!-- m for margin my for y axis margin mx for x axis margin and mt margin top ms for margin start me margin end mb margin bottom -->
+
+<header class="container-fluid py-2 bg-white position-sticky top-0 shadow-lg zindex">
+   
+        <div class="container">
+            <div class="row align-items-center" >
+                <div class="col-lg-6 col-12 text-lg-start text-center" >
+                    <img src="logo.jpg" class="img-fluid imgFlu">
+                </div> 
+                <div class="outer col-lg-6 d-flex gap-3 justify-content-lg-end col-sm-12">
+                    <button class="btn btn-outline-success"><i class="fa-brands fa-whatsapp"></i>Chat with Us</button>
+                     <button class="bg btn btn-primary"><i class="fa-solid fa-phone"></i> Call Us</button>
+                </div>
+            </div>
+        </div>
+    
+</header>
+<header class="container-fluid">
+    <div class="container">
+        <div class="row ">
+            <div class="col-12">
+                 <nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="#">
+        <img src="logo.jpg">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav"  >
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="">Course</a>
+        </li>
+       
+      </ul>
+    </div>
+
+</nav>
+
+
+
+
+
+
+
+
+
+
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+        <img src="logo.jpg">
+    </h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+   <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="">Course</a>
+        </li>
+       
+      </ul>
+  </div>
+</div>
+            </div>
+        </div>
+    </div> 
+</header>
+
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators" >
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="banner1.jpg" class="d-block w-100 img-fluid" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banner2.jpg" class="d-block w-100 h-100 img-fluid" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="banner3.jpg" class="d-block w-100 h-100 im" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+  
+<section class="container-fluid py-lg-5 py-sm-4 py-3" >
+    <div class="container">
+        <div class="row justify-content-lg-between gy-4 align-items-center">
+            <div class="col-lg-6">
+                <div class="bannerContent">
+                <h1>Career Opportunity<br> in <span>Digital Marketing</span></h1>
+                <p>Digital marketing course so good, you only-pay-after placement</p>
+                <ul class="m-0 p-0">
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Speacialization: Performance Marketing</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs 4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50 seats only</li>
+                </ul>
+                </div>
+                <div class="bannerContentBtn d-flex gap-3">
+                    <button data-bs-toggle="modal" data-bs-target="#enModal">Book 2 Days Demo</button>
+                    <button data-bs-toggle="modal" data-bs-target="#bookModal"><i class="fa-solid fa-download"></i>Download Curriculum</button>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <form action="" class="bannerForm shadow-lg">
+                    <h3>Book your Free Class Now!</h3>
+                    <p>2 days of free demo classes without paying in advance</p>
+                     <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" class="form-control">
+  </div>
+   <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" class="form-control">
+  </div>
+  <div class="mb-3">
+     <label class="form-label">Mobile Number</label>
+  <div class="input-group">
+  <span class="input-group-text" id="basic-addon1">+92</span>
+  <input type="text" class="form-control" placeholder="Enter your mobile number" ></div>
+</div>
+<div class="mb-3">
+    <button>Register Now</button>
+</div>
+                </form>
+            </div>
+        </div> 
+    </div>
+
+
+<div class="container shadow-lg mt-5 counterSection">
+     <div class="row p-4 row-cols-lg-5 row-cols-2">
+            <div class="col">
+                <h2>1000+</h2>
+                <p>Students Trained</p>
+            </div>
+            <div class="col">
+                <h2>4.5 LPA</h2>
+                <p>Students Trained</p>
+            </div>
+            <div class="col">
+                <h2>320+</h2>
+                <p>Recruiting Partners</p>
+            </div>
+            <div class="col">
+                <h2>10:00 am</h2>
+                <p>Program Timings</p>
+            </div>
+            <div class="col">
+                <h2>11th May</h2>
+                <p>Next Batch Starts</p>
+            </div>
+        </div>
+</div>
+
+</section>
+
+<section class="highLightSection container-fluid py-5 ">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12">
+             <h2>Key Highlights of the Course</h2>
+             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo veniam repellat iste! Obcaecati vitae asperiores</p>
+            </div>
+        </div>
+
+        <div class="row gy-4">
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+             <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+             <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+             <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+             <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+             <div class="col-lg-4 col-md-6 col-12">
+                <div class="bg-white p-3 d-flex gap-2 align-items-start highlightItems">
+                <img src="">
+                <div>
+                    <h5>Assignments & <br> Modules tests</h5>
+                    <p>Test your Knowledge</p>
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container-fluid py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col text-center">
+                <h2 class="fw-bold">Curriculum of <br> Our Digital Marketing</h2>
+                <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora quia id aliquid animi </p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-8 text-center">
+                <ul class="nav nav-tabs" id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#item1" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Home</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#item2" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#item3" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+  </li>
+   <li class="nav-item" role="presentation">
+    <button class="nav-link" id="home-tab" data-bs-toggle="tab" data-bs-target="#item4" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Home</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#item5" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#item6" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+  </li>
+   <li class="nav-item" role="presentation">
+    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#item7" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+  </li>
+  
+    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#item8" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+  </li>
+ 
+</ul>
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane fade show active" id="item1" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-6">
+                 <ul class="m-0 p-0 text-lg-start" >
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Speacialization: Performance Marketing</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs 4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50 seats only</li>
+                </ul>
+            </div>
+             <div class="col-6">
+                 <ul class="m-0 p-0 text-lg-start" >
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Speacialization: Performance Marketing</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> Min salary of Rs 4.5 LPA</li>
+                    <li class="mb-3"><i class="fa-solid fa-circle-check"></i> 50 seats only</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  </div>
+  <div class="tab-pane fade" id="item2" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+    <ul class="text-lg-start">
+        <li>items 1</li>
+         <li>items 1</li>
+          <li>items 1</li>
+          
+    </ul>
+  </div>
+  <div class="tab-pane fade" id="item3" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">...</div>
+  <div class="tab-pane fade" id="item4" role="tabpanel" aria-labelledby="home-tab" tabindex="0">...</div>
+  <div class="tab-pane fade" id="item5" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">...</div>
+  <div class="tab-pane fade" id="item6" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">...</div>
+  <div class="tab-pane fade" id="item7" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">...</div>
+  <div class="tab-pane fade" id="item8" role="tabpanel" aria-labelledby="disabled-tab" tabindex="0">...</div>
+</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container-fluid py-5 bg-secondary-subtle">
+     <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+       <h2 class="text-center fw-bold">Digital Marketing Course <br> FAQs</h2>
+       <p class="text-center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Delectus recusandae fuga harum fugiat a aspernatur, autem obcaecati corporis? Dolorum laborum</p>
+            <div class="accordion" id="accordionExample">
+  <div class="accordion-item mb-3">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first items accordion body.</strong> It is shown by default, until the collapse
+         plugin adds the appropriate classes that we use to style each element. These classes control the overall 
+         appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with 
+         custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within
+          the .accordion-body though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item mb-3">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second items accordion body.</strong> It is hidden by default, until the collapse 
+        plugin adds the appropriate classes that we use to style each element. These classes control the 
+        overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this
+         with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML
+          can go within the .accordion-body, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item mb-3">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third items accordion body.</strong> It is hidden by default, until the collapse 
+        plugin adds the appropriate classes that we use to style each element. These classes control the
+         overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of
+          this with custom CSS or overriding our default variables. It’s also worth noting that just about
+           any HTML can go within the.accordion-body, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+        </div>
+      </div>
+     </div>
+</section>
+
+ <script src="bootstrap.js"></script>
+</body>
+</html>
